@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Flores Opensource</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+
+        <title>Hover GIF</title>
+        <style>
+            body {
+            background-color: bisque; /* Page background color */
+        }
+
+        .text-container {
+            position: absolute;
+            left: 50%;
+            top: 50px;
+            transform: translateX(-25%);
+            background-color: yellow; /* Background for just the text */
+            padding: 10px;
+            border-radius: 5px;
+        }
+            .hover-container {
+                position: relative;
+                display: inline-block;
+                cursor: pointer;
+                color: blue; /* Link color */
+                text-decoration: underline; /* Underline like a link */
+            }
+    
+            .hover-container:hover {
+                background-color: lightblue; /* Highlight background on hover */
+            }
+    
+            .gif {
+                display: none;
+                position: absolute;
+                top: -100px; /* Adjust to move the GIF above */
+                left: 50%;
+                transform: translateX(-50%);
+                width: 120px; /* Adjust size */
+                height: auto;
+                border-radius: 8px; /* Optional */
+                box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Optional styling */
+            }
+    
+            .hover-container:hover .gif {
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <h1></h1>
+        <p><span style="font-size:70px;">"Goin' out tonight, </span> 
+            <span style="font-size:30px;">changes into something <span style="color:#ab2222;">red</span></span><br>
+        </p>
+
+        <p style="font-size: 20px;">
+            Her <strong><span style="font-size:30px;">m o t h e r</span></strong> doesn't like that kind of <del>dress</del>,<br>
+            <div style="text-align:center;">Everything she never had <mark><strong>she's showin' off</strong></mark></div><br>              
+            Drivin' too fast, <span class="hover-container">moon<img src="img/moon.gif" alt="Moon GIF" class="gif"></span> is breakin' through her hair.<br>
+            <span style="opacity: 1; font-size: 30px;">She's</span>
+            <span style="opacity: 0.9; font-size: 24px;">headin'</span>
+            <span style="opacity: 0.8; font-size: 22px;">for</span>
+            <span style="opacity: 0.7; font-size: 20px;">somethin'</span>
+            <span style="opacity: 0.6; font-size: 18px;">that</span>
+            <span style="opacity: 0.5; font-size: 16px;">she</span>
+            <span style="opacity: 0.4; font-size: 14px;">won't</span>
+            <span style="opacity: 0.3; font-size: 12px;">forget</span><br>
+            <del><span style="font-size:30px;">Havin' no regrets is all that she really wants</span></del><br>
+        </p>
+        <p> 
+            <span style="font-size:70px;">We're only gettin' older,</span>  <span style="font-size:25px;">baby</span> <br>
+            <span>And</span>
+            <span style="margin-left: 20px;">I've</span>
+            <span style="margin-left: 40px;">been</span>
+            <span style="margin-left: 60px;">thinkin'</span>
+            <span style="margin-left: 80px;">about</span>
+            <span style="margin-left: 100px;">it lately</span><br>
+            <strong><em><span style="font-size: 30px;">Does it ever drive you crazy</span></em></strong><br>
+            <u>Just how fast the night changes</u><span style="font-size: 35px;">?</span><span style="font-size: 70px;">"</span><br>
+       
+        </p>
+        <a href=" https://www.youtube.com/watch?v=syFZfO_wfMQ" target="_blank">Night Changes - One Direction</a>
+
+
+        
+      
+    </body>
+</html>
